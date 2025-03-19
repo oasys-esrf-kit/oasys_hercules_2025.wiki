@@ -15,7 +15,7 @@ Download the Miniconda 3 installer [here](https://repo.continuum.io/miniconda/Mi
 C:\Users\<user name>\Miniconda3
 ```
 
-- install it for a single user (Install for: Just Me (recommended)), and do not update paths, not register as system Python, and not open tutorials. 
+- install it for a single user (Install for: Just Me (recommended)), do not update paths, do not register as system Python, and do not open tutorials. 
 
 ## 2) Download xraylib
 
