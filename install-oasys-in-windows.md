@@ -68,7 +68,9 @@ python -m oasys.canvas -l4
 
 Oasys should appear with no add-ons.
 
-It asks you to update/install the internal libraries. Say "OK". Restart it.
+It asks you to update/install the internal libraries. Say "OK". 
+
+Restart it.
 
 Click the button "Add-Ons" in the initial form and install the required Add-ons. 
 
