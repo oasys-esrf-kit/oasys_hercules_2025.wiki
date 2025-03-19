@@ -114,7 +114,7 @@ Name the shortcut: `Oasys 1.3`
 
 Click Finish.
 
-If you want, an icon is provided in the installation script folder and you can use it for the newly made shortcut.
+If you want, an icon is provided in the installation script folder and you can use it for the newly made shortcut: https://raw.githubusercontent.com/oasys-kit/oasys-installation-scripts/refs/heads/master/Windows/aux_bin/oasys.ico .
 
 
 ## Known Issues
