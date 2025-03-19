@@ -21,7 +21,7 @@ C:\Users\<user name>\Miniconda3
 
 This step was giving problems in the automatic installation. To overcome this problem do the following:
 
-- Download the xraylib conda package from [here] (https://anaconda.org/conda-forge/xraylib/4.1.2/download/win-64/xraylib-4.1.2-py38h5d928e2_1.tar.bz2).
+- Download the xraylib conda package from [here](https://anaconda.org/conda-forge/xraylib/4.1.2/download/win-64/xraylib-4.1.2-py38h5d928e2_1.tar.bz2).
 - Move the downloaded file to the home directory C:\Users\<user name>\
 
 ## 3) Install packages
@@ -114,7 +114,7 @@ Name the shortcut: `Oasys 1.3`
 
 Click Finish.
 
-If you want, an icon is provided in the installation script folder and you can use it for the newly made shortcut: https://raw.githubusercontent.com/oasys-kit/oasys-installation-scripts/refs/heads/master/Windows/aux_bin/oasys.ico .
+If you want, an icon provided in the installation script folder can be used in the newly made shortcut. Download the icon [here](https://raw.githubusercontent.com/oasys-kit/oasys-installation-scripts/refs/heads/master/Windows/aux_bin/oasys.ico).
 
 
 ## Known Issues
