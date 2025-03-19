@@ -1,4 +1,4 @@
-## 1) Reinstall Miniconda 3 
+## 1) Download and (re)install Miniconda 3 
 
 If you tried the automatic script to install Oasys and it failed, remove Miniconda 3 from the system, by deleting the folder:
 
@@ -8,15 +8,35 @@ C:\Users\<user name>\Miniconda3
 
 replacing ```<user name>``` with the name of your current user.
 
-Download the Miniconda 3 installer [here](https://repo.continuum.io/miniconda/Miniconda3-py38_4.9.2-Windows-x86_64.exe). Run the executable and install Miniconda 3 in the home folder of your current user: 
+Download the Miniconda 3 installer [here](https://repo.continuum.io/miniconda/Miniconda3-py38_4.9.2-Windows-x86_64.exe). Run the executable and
+- install Miniconda 3 with destination folder your home folder: 
 
 ```
 C:\Users\<user name>\Miniconda3
 ```
 
-## 2) Install OASYS
+- install it for a single user (Install for: Just Me (recommended)), and do not update paths, not register as system Python, and not open tutorials. 
 
-From the start menu, open the program: "Anaconda Prompt (Miniconda 3)". It will open a command prompt configured to run under the proper Miniconda 3 environment.
+## 2) Download xraylib
+
+This step was giving problems in the automatic installation. To overcome this problem do the following:
+
+- Download the xraylib conda package from [here] (https://anaconda.org/conda-forge/xraylib/4.1.2/download/win-64/xraylib-4.1.2-py38h5d928e2_1.tar.bz2).
+- Move the downloaded file to the home directory C:\Users\<user name>\
+
+## 3) Install packages
+
+- Open a Command Prompt window (e.q. Search cmd) and sit (if is not done) the home directory C:\Users\<user name>\
+- Activate Miniconda3 by:
+```
+Miniconda3\Scripts\activate
+```
+You may check that is working well:
+```
+where python
+C:\<user name>\\Miniconda3\python.exe
+...
+```
 
 Execute the following commands in succession:
 
@@ -27,44 +47,50 @@ pip install pip --upgrade
 (note: ignore the error message on access denied/permissions, it's harmless. To be sure, retype the command and see if pip is declared up to date)
 
 ```
-conda install -c conda-forge xraylib=4.1.2
-```
-
-(note: this operation will take some minutes)
-
-```
+conda install xraylib-4.1.2-py38h5d928e2_1.tar.bz2
 pip install oasys1 --upgrade
+pip uninstall -y oasys-srwpy
+pip install oasys-srwpy --upgrade
+pip uninstall -y PyQtWebEngine
+pip install PyQtWebEngine==5.14.0
 ```
 
-**DO NOT** leave the Anaconda Prompt.
 
-## 3) Check OASYS
+## 4) Check OASYS, update libraries, and install add-ons
 
-From the Anaconda prompt execute the following command:
+From the cmd prompt execute the following command:
 
 ```
 python -m oasys.canvas -l4
 ```
 
-Oasys should appear with no add-ons. Close Oasys.
+Oasys should appear with no add-ons.
 
-**DO NOT** leave the Anaconda Prompt.
+It asks you to update/install the internal libraries. Say "OK". Restart it.
 
-## 4) Fix and install Oasys libraries
+Click the button "Add-Ons" in the initial form and install the required Add-ons. 
 
-From the Anaconda prompt execute the following commands in succession:
 
+Check all the add-ons.
+
+For HERCULES 2025 you need the ESRF add-on. Install it either
+- inside Oasys, follow the instuctions in https://github.com/oasys-esrf-kit/OASYS1-ESRF-Extensions
+- in the Command Prompt, enter
 ```
-pip uninstall -y oasys-srwpy
-
-pip install oasys-srwpy --upgrade
-
-pip uninstall -y PyQtWebEngine
-
-pip install PyQtWebEngine==5.14.0
+pip install OASYS1-ESRF-Extensions --upgrade
 ```
 
-## 6) Create Oasys Icon
+## 6) Start Oasys (at any moment)
+You can start Oasys manually. Open Command Prompt (Search: cmd) and enter:
+
+```
+Miniconda3\Scripts\activate
+python -m oasys.canvas -l4
+```
+
+To make this task easier, you can (optionally) create a shortcut in the Desktop. For that follow the next section.
+
+## 7) Create Oasys Icon
 
 This step is optional, but highly recommended. 
 
@@ -91,13 +117,6 @@ Click Finish.
 If you want, an icon is provided in the installation script folder and you can use it for the newly made shortcut.
 
 
-## 7) Install Oasys Add-Ons
-
-Double click the Oasys shortcut in the desktop and click the button "Add-Ons" in the initial form and install the required Add-ons. 
-
-[[images/welcome2.png]]
-
-
 ## Known Issues
 
 Recently, the Add-on ShadowOui-Advanced-Tools does not install correctly, since the package retrieved by pip is corrupted.
@@ -122,5 +141,4 @@ High DPI displays may cause some problem to run Oasys. The solution is to overri
 3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
 4. Click Ok and then Ok or Apply.
 
-[[images/windows_high_dpi.png]]
 
