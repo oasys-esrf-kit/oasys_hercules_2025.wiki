@@ -51,6 +51,8 @@ conda install xraylib-4.1.2-py38h5d928e2_1.tar.bz2
 pip install oasys1 --upgrade
 pip uninstall -y oasys-srwpy
 pip install oasys-srwpy --upgrade
+pip uninstall -y syned-gui
+pip install syned-gui --upgrade
 pip uninstall -y PyQtWebEngine
 pip install PyQtWebEngine==5.14.0
 ```
