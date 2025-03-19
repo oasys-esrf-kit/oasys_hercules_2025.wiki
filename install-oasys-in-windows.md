@@ -123,17 +123,11 @@ If you want, an icon provided in the installation script folder can be used in t
 
 ## Known Issues
 
-Recently, the Add-on ShadowOui-Advanced-Tools does not install correctly, since the package retrieved by pip is corrupted.
+Recently, the Add-on ShadowOui-Advanced-Tools does not install correctly, since the package retrieved by pip is corrupted. You can either:
 
-By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `fix_addons1.3.bat`.
+- By using File Explorer, download the installation package from [here](https://github.com/oasys-kit/oasys-installation-scripts/tree/master), go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `fix_addons1.3.bat`.
 
-Alternatively, you can open a command prompt and type:
-
-```
-cd Desktop\oasys-installation-scripts\Windows
-
-fix_addons1.3
-```
+- Alternatively, you can download this script from [here](https://raw.githubusercontent.com/oasys-kit/oasys-installation-scripts/refs/heads/master/Windows/fix_addons1.3.bat) and double-open click on it.
 
 ***
 
